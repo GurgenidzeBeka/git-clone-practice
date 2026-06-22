@@ -1,4 +1,4 @@
 # git-clone-practice
 
 
-"This change is gonna stay"
+"This text has been added form github interface and is about to be pulled"
